@@ -1,0 +1,27 @@
+C0 <= 4.1 C1, all lambda. Mesh minima exceed .168 and .2474.
+Field, character lower endpoints 55 1.0 3.993678 10.955792
+Field, character lower endpoints 80 1.0 5.285722 21.65314
+Field, character lower endpoints 90 1.0 6.015799 29.174044
+L(80)/L(55) <= 2.84 when C0 <= 9 C1
+L(80)/L(55) <= 2.52 when C0 <= 4.1 C1
+L(90)/L(55) <= 3.88 when C0 <= 4.1 C1
+lambda 7.8 example, ratio 3.602627
+The example compares line losses only.
+Field, character lower endpoints 90 1.0 6.015799 29.174044
+90 K = 9 relaxed lower and upper 12.90717663404429 12.908 separate sectors 20.062727074058945
+Field, character lower endpoints 90 1.0 6.015799 29.174044
+90 K = 4.1 relaxed lower and upper 9.724353611655655 9.725 separate sectors 16.67501374431981
+Field, character lower endpoints 80 1.0 5.285722 21.65314
+80 K = 9 relaxed lower and upper 8.022109870370093 8.023 separate sectors 11.459153702246063
+Field, character lower endpoints 80 1.0 5.285722 21.65314
+80 K = 4.1 relaxed lower and upper 6.379222073955581 6.38 separate sectors 9.90977468026927
+excess ceiling 130.988 missing fraction 0.24719540229885056 reference needed 14.612025529056096
+excess ceiling 95.975 missing fraction 0.44841954022988506 reference needed 19.94269340974212
+excess ceiling 36.157 missing fraction 0.7922011494252874 reference needed 52.93580772741101
+Pause 0.89161721 0.11138303 0.07309672
+50 MHz reference cost 18.600582
+B 0 L 18.601863 11+L 29.601863 rescaled loss 11.00076 less 11.00076
+B 55 L 48.622540 11+L 59.622540 rescaled loss 28.75437 less 11.00076
+B 80 L 128.807722 11+L 139.807722 rescaled loss 76.17423 less 11.00076
+B 90 L 203.737566 11+L 214.737566 rescaled loss 120.48619 less 11.00076
+Uniform pause ratio: 4.4152864181982725 4.416528735622597

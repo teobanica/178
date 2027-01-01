@@ -1,0 +1,49 @@
+B, E, fast %, corrected ps (velocity, phase) 55 0.026627970 63.907128 74.111012 83.348081
+B, E, fast %, corrected ps (velocity, phase) 60 0.031801509 67.489869 89.290688 103.635787
+B, E, fast %, corrected ps (velocity, phase) 65 0.037466414 68.304155 97.615263 116.772960
+B, E, fast %, corrected ps (velocity, phase) 70 0.043633540 70.866887 121.443627 151.631327
+B, E, fast %, corrected ps (velocity, phase) 75 0.050314808 72.375916 141.134897 184.562902
+B, E, fast %, corrected ps (velocity, phase) 80 0.057523260 74.141091 166.655432 230.963539
+B, E, fast %, corrected ps (velocity, phase) 85 0.065273112 76.096881 201.375133 300.784728
+B, E, fast %, corrected ps (velocity, phase) 90 0.073579816 79.206507 254.399772 430.297550
+Blue midpoints [(-44.59127744265279, -44.591277442628964), (-39.01570908705635, -39.01570908703252)]
+velocity best power 3 factor 1.029463 other squared lower bounds 1.447695994798674 1.3584830022445904
+phase best power 4 factor 1.038966 other squared lower bounds 1.4139640643919082 1.3369108910564604
+Optical endpoint enclosures (-48.353096767648275, -48.35309676762445) (-35.990840235796895, -35.990840235773064)
+velocity 3 active pair 85 60 threshold 0.22804980
+velocity 4 active pair 85 60 threshold 0.83475983
+velocity 85/60 upper bound and partition lower bound 3.3222421335146834 3.402025992039628
+velocity 1 j -42 theta 13.6 allowed 13.253167576953695 13.992354859216464 plateau True tight False
+velocity 1 minimum fraction 0.001532
+velocity 3 minimum fraction 0.036791
+velocity 4 minimum fraction 0.293419
+velocity 5 minimum fraction 0.481972
+velocity 6 minimum fraction 0.620210
+velocity 7 minimum fraction 0.727990
+phase 2 active pair 55 90 threshold 0.92748661
+phase 3 active pair 85 70 threshold 0.03332830
+phase 4 active pair 85 60 threshold 0.69486177
+phase 5 active pair 85 60 threshold 0.90117694
+phase 6 active pair 85 60 threshold 0.99948859
+phase 85/60 upper bound and partition lower bound 4.451178265180192 5.551785500571517
+phase 1 j -42 theta 14.7 allowed 14.585816850848977 14.91290452100702 plateau True tight False
+phase 1 minimum fraction 0.034114
+phase 3 minimum fraction 0.005484
+phase 4 minimum fraction 0.265680
+phase 5 minimum fraction 0.461635
+phase 6 minimum fraction 0.605300
+phase 7 minimum fraction 0.715829
+velocity 2 j -42 theta 12.3 allowed 11.921908783931055 12.686766001468085 plateau False tight False
+velocity 3 j -42 theta 3.6 allowed 3.129555202603856 4.118641588477596 plateau False tight False
+velocity 4 j -42 theta 1.05 allowed 1.0225584230945703 1.0715723658091925 plateau False tight False
+phase 3 j -42 theta 4.9 allowed 4.67378015378075 5.197322508624592 plateau False tight False
+phase 4 j -42 theta 1.4 allowed 1.2073070451823125 1.6442919161873653 plateau False tight False
+phase 5 j -42 theta 0.42 allowed 0.40890374557293174 0.43151409515251254 plateau False tight False
+phase 6 j -967/20 theta 0.3467 allowed 0.34647140679447186 0.3470491558169461 plateau False tight False
+velocity 2 j -196/5 theta 9.85 allowed 9.8121790237494 9.881385194448345 plateau False tight True
+velocity 3 j -42 theta 3.6 allowed 3.129555202603856 4.118641588477596 plateau False tight True
+velocity 4 j -42 theta 1.05 allowed 1.0225584230945703 1.0715723658091925 plateau False tight True
+phase 3 j -42 theta 4.674 allowed 4.67378015378075 4.675330080347325 plateau False tight True
+phase 4 j -42 theta 1.4 allowed 1.2073070451823125 1.6442919161873653 plateau False tight True
+phase 5 j -42 theta 0.42 allowed 0.40890374557293174 0.43151409515251254 plateau False tight True
+All elastic power checks passed.

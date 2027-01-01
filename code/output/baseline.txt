@@ -1,0 +1,7 @@
+Optical endpoint enclosures (-48.353096767648275, -48.35309676762445) (-35.990840235796895, -35.990840235773064)
+N 65 85 1 0.496798
+N 85 60 4 3.818679
+velocity 3 e 0.12646633 r 11.000000 normalized delay at zero 0.026432
+phase 2 e 0.95682879 r 11.000000 normalized delay at zero 0.005654
+phase 3 e 0.00000000 r 5.940519 normalized delay at zero 0.013016
+All zero field power checks passed.
